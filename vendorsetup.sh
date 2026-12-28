@@ -45,7 +45,7 @@ fetch_sdm845_common_repo() {
 fetch_enjoy_common_repo() {
 	local URL=https://github.com/ThRE-Team/sdm845_fox.git;
 	local common=device/xiaomi/sdm845-common;
-	local branch=enjoy_common;
+	local branch=enjoy_common_20261226;
 
 	if [ ! -d $common ]; then
 		echo "Cloning Enjoy Common: $URL ... to $common";
