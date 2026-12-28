@@ -32,10 +32,10 @@
 	export FOX_DELETE_AROMAFM=1
 	export OF_PATCH_AVB20=1
 	export FOX_USE_NANO_EDITOR=1
-	export FOX_USE_SPECIFIC_MAGISK_ZIP=~/Magisk/Magisk-v30.7.zip
+	export FOX_USE_SPECIFIC_MAGISK_ZIP=~/Magisk/Magisk-v31.1.zip
 	export OF_MAINTAINER="ThRE-Team"
 	export FOX_MAINTAINER_PATCH_VERSION="6"
-	curl -Lo ~/Magisk/Magisk-v30.7.zip --create-dirs https://github.com/topjohnwu/Magisk/releases/download/v30.7/Magisk-v30.7.apk
+	curl -Lo ~/Magisk/Magisk-v31.1.zip --create-dirs https://github.com/topjohnwu/Magisk/releases/download/v31.1/Magisk-v31.1.apk
 
     	# dynamic partitions ?
 	export FOX_RECOVERY_SYSTEM_PARTITION="/dev/block/mapper/system"
