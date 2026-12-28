@@ -34,7 +34,7 @@
 	export FOX_USE_NANO_EDITOR=1
 	export FOX_USE_SPECIFIC_MAGISK_ZIP=~/Magisk/Magisk-v30.7.zip
 	export OF_MAINTAINER="ThRE-Team"
-	export FOX_MAINTAINER_PATCH_VERSION="5"
+	export FOX_MAINTAINER_PATCH_VERSION="6"
 	curl -Lo ~/Magisk/Magisk-v30.7.zip --create-dirs https://github.com/topjohnwu/Magisk/releases/download/v30.7/Magisk-v30.7.apk
 
     	# dynamic partitions ?

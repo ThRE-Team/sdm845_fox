@@ -176,7 +176,11 @@ BOARD_AVB_RECOVERY_ROLLBACK_INDEX_LOCATION := 1
 TW_FRAMERATE := 60
 
 # Python
-TW_INCLUDE_PYTHON := true
+ifeq ($(FOX_KERNEL),4.19)
+    TW_INCLUDE_PYTHON := false
+else
+    TW_INCLUDE_PYTHON := true
+endif
 
 # FDE
 ifeq ($(FOX_ENABLE_SDM845_FDE),true)
